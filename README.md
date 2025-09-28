@@ -32,8 +32,8 @@ This tool is perfect for developers who want to avoid repetitive command-line ta
 
 1. **Clone the repository:**
    ```sh
-   git clone https://github.com/<your-github-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/smailaitelasri/Python_Packages_Manager.git
+   cd smailaitelasri
    ```
 
 2. **(Optional) Create a virtual environment:**
